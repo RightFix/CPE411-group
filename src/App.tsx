@@ -152,7 +152,7 @@ function Footer() {
         className="footer-link"
       >
         <GitHubIcon size={16} />
-        <span>Powered by RightFix</span>
+        <span>Powered by RightFix X Idighs</span>
       </a>
     </footer>
   );
